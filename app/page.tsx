@@ -7,7 +7,7 @@ export default function Home() {
         {/* Header */}
         <header className="mb-16 text-center">
           <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-blue-600">
-            Assessment Hub
+            Assessment
           </p>
 
           <h1 className="text-4xl font-bold text-slate-900 sm:text-5xl">
